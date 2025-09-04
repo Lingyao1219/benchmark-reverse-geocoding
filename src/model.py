@@ -84,6 +84,7 @@ def load_api_key(provider: str) -> str:
     provider_key_map = {
         'openai': 'openai_key',
         'anthropic': 'claude_key',
+        'gemini': 'gemini_key',
         'togetherai': 'together_key'
     }
     key_identifier = provider_key_map.get(provider.lower())
